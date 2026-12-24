@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Funniest One-Line Excuse for Being Late to Work": a program that writes one punchy, original one-line excuse (1-140 chars) to /output/entry.txt.
